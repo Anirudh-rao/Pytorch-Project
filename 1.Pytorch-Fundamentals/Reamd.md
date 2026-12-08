@@ -1,0 +1,3 @@
+## Pytorch Fundamentals
+ 
+In this Section, you’ll get started with PyTorch, the framework that revolutionized deep learning by making it as intuitive as writing Python code. You’ll progress from a single neuron that models linear relationships to multi-neuron networks with activation functions for complex patterns. Along the way, you’ll build and train your first models, learn how to work with tensors, and see the complete machine learning pipeline in action.
